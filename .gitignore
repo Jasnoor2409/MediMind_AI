@@ -43,3 +43,6 @@ backend/app/ml/saved_models/*.pkl
 # IDEs
 .vscode/
 .idea/
+
+# Include trained ANN model files
+!backend/app/ml/saved_models/*.pkl
